@@ -34,6 +34,9 @@ nav a:hover { color: #b08d57; }
 .card:hover {
   border-radius: 50%;
 }
+.card:hover img {
+  border-radius: 50%;
+}
 .card h3 { margin-top: 0; }
 
 .palaces {
