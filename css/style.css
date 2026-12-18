@@ -1,0 +1,52 @@
+/*  General  */
+* { box-sizing: border-box; }
+body { font-family: Georgia, serif; background-color: #14090b; color: #e8e0d8; margin: 0; line-height: 1.6; }
+h1, h2, h3 { color: #c9ccd1; }
+h1 { font-size: 34px; margin-top: 0; }
+a { color: #b08d57; }
+a:hover { color: #ffffff; }
+main { max-width: 1000px; margin: auto; padding: 20px; }
+img { max-width: 100%; }
+address { font-style: normal; margin-bottom: 15px; }
+
+/*Header and navigation */
+header { display: flex; justify-content: space-between; align-items: center; background-color: #1a080a; border-bottom: 3px solid #b08d57; padding: 10px 20px; }
+.brand { flex: 1; color: #c9ccd1; font-size: 22px; margin: 0 0 0 12px; }
+nav a { color: #c9ccd1; margin-left: 14px; text-decoration: none; }
+nav a:hover { color: #b08d57; }
+
+/* Hero and About (text + picture) */
+.hero, .about { display: flex; align-items: center; gap: 24px; }
+.hero div, .about div { flex: 1; }
+.hero img, .about img { width: 45%; border: 4px double #c9ccd1; border-radius: 10px; }
+.btn { display: inline-block; background-color: #040035; color: white; padding: 10px 20px; border: 1px solid #b08d57; border-radius: 8px; text-decoration: none; }
+.btn:hover, button:hover { background-color: #850505; color: white; }
+
+/* Cards */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.card { background-color: #2a0f14; border: 2px solid #b08d57; border-radius: 10px; padding: 14px; }
+.card h3 { margin-top: 0; }
+
+.palaces {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+/* Forms  */
+.box { max-width: 600px; margin: auto; background-color: #1d0c0f; border: 3px double #c9ccd1; border-radius: 10px; padding: 20px; }
+label { display: block; margin-top: 12px; }
+input, textarea, select { display: block; width: 100%; padding: 8px; margin-top: 4px; background-color: #14090b; color: #e8e0d8; border: 1px solid #c9ccd1; border-radius: 6px; font-family: inherit; }
+button { margin-top: 18px; background-color: #000130; color: white; padding: 10px 24px; border: 1px solid #b08d57; border-radius: 8px; font-family: inherit; }
+
+/* Footer  */
+footer { background-color: #000000; color: #c9ccd1; text-align: center; padding: 10px; font-size: 14px; border-top: 3px solid #b08d57; }
+
+/* Small screens (same syntax as Week 9, Example 10.7)  */
+@media (max-width: 768px) {
+  header, .hero, .about { flex-direction: column; text-align: center; }
+  .brand { margin: 8px 0; }
+  .hero img, .about img { width: 100%; }
+  nav a { margin: 0 7px; }
+}

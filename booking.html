@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Booking - State Russian Museum</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header><img src="images/logo.svg" alt="Museum emblem" width="50"><p class="brand">State Russian Museum</p>
+<nav><a href="index.html">Home</a> <a href="about.html">About</a> <a href="archive.html">Archive</a> <a href="booking.html">Booking</a> <a href="contact.html">Contact</a></nav></header>
+<main>
+<section class="box">
+<h1>Book Your Visit</h1>
+<p>Send us your visit request. For official tickets and prices, check the museum's own website. Approximate prices: adult 300 RUB, student 150 RUB, under 18 free. Hours are about 10:00-18:00, closed on Tuesday.</p>
+<form id="form" action="#" method="get">
+<label for="name">Name:</label><input type="text" id="name" name="name" required>
+<label for="email">Email:</label><input type="email" id="email" name="email" required>
+<label for="date">Visit date:</label><input type="date" id="date" name="date" required>
+<label for="tickets">Number of tickets:</label><input type="number" id="tickets" name="tickets" min="1" max="10" required>
+<label for="type">Ticket type:</label>
+<select id="type" name="type"><option>Adult (about 300 RUB)</option><option>Student (about 150 RUB)</option><option>Under 18 (free)</option></select>
+<button type="submit">Send request</button>
+</form></section>
+</main>
+<footer><p>&copy; Shahad Ali Hasan Jassim project about the State Russian Museum. Not the official website.</p></footer>
+<script src="js/script.js"></script>
+</body>
+</html>
